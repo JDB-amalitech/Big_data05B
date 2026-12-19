@@ -44,5 +44,20 @@ gives each row one outcome (section 4).
   before it is complete. Not visible afterwards in the files; the pipeline must cope (see the ingestion ADR).
 
 ## 4. Reconciliation through the pipeline
-*To be completed in Phase 2: every raw row → loaded, duplicate, conflict or quarantined (with reason),
-totals equal to the rows in the files.*
+Clean run: 5-minute feed, 100 files, 7,896 rows written (generator summary), then the re-upload of 50 files
+(`work/02_pipeline/evidence/01_clean_run_5min_and_replay.txt`). Each line gets exactly one outcome.
+
+| | Feed | After re-upload |
+|---|---|---|
+| lines read | 7,992 | 11,944 |
+| header lines | 96 | 144 |
+| loaded (= rows in raw_events) | 7,684 | **7,684 (unchanged)** |
+| duplicates | 57 | 3,889 |
+| conflicts (same ID, different content) | 22 | 33 |
+| quarantined (with reason) | 133 | 194 |
+| scoreboard rows differing from a recount of raw_events | 0 | **0** |
+
+Data rows: 7,684 + 57 + 22 + 133 = 7,896, equal to the generator's count. The re-upload added
+3,952 lines (3,832 duplicates + 11 conflicts + 61 quarantined + 48 headers) and loaded none of them.
+A line copied from a bad line is quarantined for its first problem, so duplicates here (57) are a
+little lower than the copies counted in profiling.

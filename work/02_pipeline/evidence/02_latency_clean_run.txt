@@ -1,0 +1,19 @@
+Measured on: Spark container 2 CPUs / 4 GB (driver 2 GB), PostgreSQL container, Docker Desktop on a Windows laptop
+Run: events_v1, 5-minute feed (100 files) + re-upload of 50 files, 2026-12-19 UTC
+ batches | p50_s | p95_s | max_s 
+---------+-------+-------+-------
+      63 |   5.5 |   7.3 |  17.7
+(1 row)
+
+ rows | p50_s | p95_s | max_s 
+------+-------+-------+-------
+ 7684 |   4.4 |   8.7 |  17.6
+(1 row)
+
+ batch_id | files | lines_read | oldest_file_s |         committed_at          
+----------+-------+------------+---------------+-------------------------------
+        0 |     2 |        203 |          17.7 | 2026-12-19 12:40:08.75915+00
+        1 |     5 |        358 |          14.8 | 2026-12-19 12:40:11.877643+00
+        9 |     2 |        144 |           8.5 | 2026-12-19 12:40:53.805419+00
+(3 rows)
+
