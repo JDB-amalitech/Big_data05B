@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Kloud Kart live pipeline: one entry point for start, stop, status and checks.
-# Usage: ./run.sh setup | start | stop | status | check | logs | rebuild-scoreboard | reset-test
+# Usage: ./run.sh setup | start | stop | status | check | latency | logs | rebuild-scoreboard | reset-test
 # Run name (one checkpoint per name): RUN_NAME=events_v2 ./run.sh start   (default events_v1)
 # No passwords here: psql runs inside the db container, using that container's own settings.
 set -euo pipefail
@@ -40,6 +40,16 @@ case "${1:-status}" in
     echo "SELECT (SELECT count(*) FROM raw_events) AS raw_events, (SELECT sum(loaded) FROM batches) AS loaded;" | sql
     echo "--- scoreboard vs recomputed from raw events (must be 0)"
     echo "SELECT count(*) AS differing_rows FROM scoreboard_diff;" | sql ;;
+  latency)
+    echo "--- landed -> committed per batch (oldest file in each batch), in seconds"
+    printf "%s\n" \
+      "SELECT 'all batches' AS scope, count(*) AS batches, round(percentile_cont(0.5) WITHIN GROUP (ORDER BY oldest_file_s)::numeric, 1) AS p50_s, round(percentile_cont(0.95) WITHIN GROUP (ORDER BY oldest_file_s)::numeric, 1) AS p95_s, max(oldest_file_s) AS max_s FROM batch_latency WHERE run_name = '$RUN'" \
+      "UNION ALL SELECT 'after start-up (batch 2+)', count(*), round(percentile_cont(0.5) WITHIN GROUP (ORDER BY oldest_file_s)::numeric, 1), round(percentile_cont(0.95) WITHIN GROUP (ORDER BY oldest_file_s)::numeric, 1), max(oldest_file_s) FROM batch_latency WHERE run_name = '$RUN' AND batch_id >= 2;" \
+      | sql
+    echo "--- feed rate actually delivered"
+    printf "%s\n" \
+      "SELECT sum(lines_read - header_lines) AS event_rows, round(extract(epoch FROM max(last_landed_at) - min(first_landed_at))::numeric, 0) AS feed_seconds, round((sum(lines_read - header_lines) / nullif(extract(epoch FROM max(last_landed_at) - min(first_landed_at)), 0))::numeric, 1) AS feed_events_per_s FROM batches WHERE run_name = '$RUN';" \
+      | sql ;;
   logs)
     tail -f "$LOG" ;;
   rebuild-scoreboard)
@@ -56,5 +66,5 @@ case "${1:-status}" in
     fi
     echo "reset done" ;;
   *)
-    echo "usage: ./run.sh setup|start|stop|status|check|logs|rebuild-scoreboard|reset-test"; exit 1 ;;
+    echo "usage: ./run.sh setup|start|stop|status|check|latency|logs|rebuild-scoreboard|reset-test"; exit 1 ;;
 esac
