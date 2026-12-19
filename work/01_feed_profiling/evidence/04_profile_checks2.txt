@@ -1,0 +1,5 @@
+1. odd category labels: {'odd label, DIFFERENT category': 167, 'odd label, SAME category as the product': 75}
+   products with more than one CORRECTLY spelled category: 1 of 121
+2. distinct GHS prices per product: {1: 115, 26: 1, 0: 2}
+3. epoch rows after their file time: 60, max 0.996 s
+4. repeated ids: {'another file, different content': 152, 'same file, same content': 230, 'another file, same content': 15811}

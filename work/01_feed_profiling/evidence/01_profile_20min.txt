@@ -1,0 +1,139 @@
+folders: samples/profile
+files: 399 | with header: 390 | hidden/partial files: 0
+data rows: 31538
+
+header
+       384  'header with 12 columns'
+         9  'no header line'
+         6  'header with 13 columns'
+
+fields
+     30983  '12 fields'
+       477  '13 fields'
+        12  '5 fields'
+        12  '8 fields'
+        11  '7 fields'
+        11  '4 fields'
+         9  '9 fields'
+         9  '10 fields'
+         8  '6 fields'
+         6  '11 fields'
+
+dup_in_file
+       226  'extra identical copies within the same file'
+
+ids
+       230  'id seen before: same content'
+       102  'id seen before: DIFFERENT content'
+
+time_format
+     25062  'yyyy-mm-dd hh:mm:ss'
+      4073  'iso with +00:00'
+      1721  'epoch milliseconds'
+       515  'dd/mm/yyyy hh:mm'
+        51  'yyyy-mm-dd hh:mm:ss (impossible value)'
+        38  'unrecognised'
+
+day_first
+       515  'dd/mm rows with day > 12 (proves day-first)'
+
+lateness
+     29869  '0-30 s'
+       962  '2-30 min'
+       349  '30 s-2 min'
+       130  'over 2 h'
+        60  'in the future'
+         1  '30 min-2 h'
+
+event_type
+     13081  'view'
+      4483  'product_view'
+      4463  'View'
+      4436  'PAGE_VIEW'
+      2425  'add_to_cart'
+       875  'cart_add'
+       804  'AddToCart'
+       468  'purchase'
+       153  'PURCHASE'
+       141  'Purchase'
+       131  'checkout'
+
+category
+      9520  'Phones and Accessories'
+      7339  'Groceries'
+      7305  'Appliances'
+      7139  'Fashion'
+        37  'phones & accessories'
+        33  'Phones and accessories'
+        32  'fashion'
+        29  'Groceries '
+        26  'PHONES AND ACCESSORIES'
+
+currency
+     31096  'GHS'
+       364  'GHp'
+
+unit_price
+     31260  'numeric'
+        49  "not a number: 'GHS 240.00'"
+        41  "not a number: '1,240.00'"
+        41  "not a number: ''"
+        35  "not a number: 'null'"
+        34  "not a number: 'N/A'"
+
+quantity
+     29975  '1'
+       843  '2'
+       362  '3'
+       105  '5'
+        63  '-1'
+        61  '-2'
+        51  '0'
+
+product_id
+     31239  '9000-9999'
+       125  'blank'
+        96  'outside 9000-9999'
+
+session_id
+     31333  'present'
+       127  'blank'
+
+customer_id
+     18162  'present'
+     13298  'blank (anonymous)'
+
+device
+     15884  'android'
+      5238  'desktop'
+      5207  'mobile_web'
+      5131  'ios'
+
+city
+      6245  'Accra'
+      3270  'Cape Coast'
+      3201  'Ho'
+      3181  'Lagos'
+      3171  'Tema'
+      3166  'Kumasi'
+      3070  'Sunyani'
+      3053  'Takoradi'
+      3031  'Tamale'
+        13  'Accra, Greater Accra'
+        12  'Tema, Greater Accra'
+        10  'Takoradi, Greater Accra'
+         8  'Lagos, Greater Accra'
+         7  'Ho, Greater Accra'
+         7  'Cape Coast, Greater Accra'
+         5  'Sunyani, Greater Accra'
+         5  'Kumasi, Greater Accra'
+         5  'Tamale, Greater Accra'
+
+lateness by time format
+  yyyy-mm-dd hh:mm:ss: {'0-30 s': 24161, '2-30 min': 799, 'over 2 h': 102}
+  epoch milliseconds: {'0-30 s': 1605, '2-30 min': 41, 'in the future': 60, 'over 2 h': 12, '30 min-2 h': 1, '30 s-2 min': 2}
+  iso with +00:00: {'0-30 s': 3944, '2-30 min': 113, 'over 2 h': 16}
+  dd/mm/yyyy hh:mm: {'30 s-2 min': 347, '0-30 s': 159, '2-30 min': 9}
+
+GHp vs GHS median price for the same product: ratio min 100.0, max 100.0 over 26 products
+products seen with more than one category (after lower-casing/trimming): 26
