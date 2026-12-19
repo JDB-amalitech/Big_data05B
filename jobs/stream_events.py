@@ -157,7 +157,14 @@ def main():
              .start())
     print(f"streaming {LANDING} -> PostgreSQL as run '{RUN_NAME}', trigger {TRIGGER}, "
           f"checkpoint {CHECKPOINTS}/{RUN_NAME}", flush=True)
-    query.awaitTermination()
+    stop_file = f"{CHECKPOINTS}/STOP_{RUN_NAME}"            # run.sh stop creates it
+    while query.isActive:
+        if os.path.exists(stop_file):
+            print("stop requested: finishing the current batch, then stopping", flush=True)
+            query.stop()                                    # waits for the batch in progress
+            os.remove(stop_file)
+            break
+        query.awaitTermination(5)
 
 
 if __name__ == "__main__":
