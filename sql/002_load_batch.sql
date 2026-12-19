@@ -26,7 +26,7 @@ BEGIN
       FROM stage_rows
      WHERE run_name = p_run AND batch_id = p_batch AND NOT is_header AND reason IS NULL
        AND category_label IN ('Phones and Accessories', 'Appliances', 'Fashion', 'Groceries')
-     ORDER BY product_id, (price_source = 'feed') DESC, source_file, line_no
+     ORDER BY product_id, (price_source = 'feed') DESC NULLS LAST, source_file, line_no
     ON CONFLICT (product_id) DO UPDATE SET price_ghs = COALESCE(products.price_ghs, EXCLUDED.price_ghs);
 
     -- 3. resolve category and price, and decide each data line's outcome
