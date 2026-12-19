@@ -18,3 +18,4 @@ Thumbs.db
 # local scratch
 *.log
 tmp/samples/
+jobs/logs/

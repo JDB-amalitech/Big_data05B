@@ -1,0 +1,32 @@
+Measured on: Spark container 2 CPUs / 4 GB (driver 2 GB); run A, normal feed, 10 min, 2026-12-19 UTC
+--- landed -> committed per batch (oldest file in each batch), in seconds
+           scope           | batches | p50_s | p95_s | max_s 
+---------------------------+---------+-------+-------+-------
+ all batches               |     156 |   6.7 |  16.9 |  22.2
+ after start-up (batch 2+) |     154 |   6.7 |  16.8 |  22.2
+(2 rows)
+
+--- feed rate actually delivered
+ event_rows | feed_seconds | feed_events_per_s 
+------------+--------------+-------------------
+      27439 |         2232 |              12.3
+(1 row)
+
+--- every line accounted for (lines = headers + loaded + duplicates + conflicts + quarantined)
+ lines | accounted | loaded | duplicates | conflicts | quarantined 
+-------+-----------+--------+------------+-----------+-------------
+ 27776 |     27776 |  15181 |       4019 |      7767 |         472
+(1 row)
+
+--- loaded rows in raw_events vs loaded in batches
+ raw_events | loaded 
+------------+--------
+      15181 |  15181
+(1 row)
+
+--- scoreboard vs recomputed from raw events (must be 0)
+ differing_rows 
+----------------
+              0
+(1 row)
+
