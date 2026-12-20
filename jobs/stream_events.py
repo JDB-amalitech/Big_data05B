@@ -138,6 +138,9 @@ def make_loader(spark, url, props):
 
 def main():
     url, props = pg_settings()
+    stop_file = f"{CHECKPOINTS}/STOP_{RUN_NAME}"            # run.sh stop creates it
+    if os.path.exists(stop_file):                           # a stop request left from an earlier run
+        os.remove(stop_file)
     spark = (SparkSession.builder.appName(f"kloudkart_{RUN_NAME}")
              .config("spark.sql.session.timeZone", "UTC")          # all times in UTC (= Ghana time)
              .config("spark.sql.shuffle.partitions", "2")          # no shuffles here; 2 CPUs
@@ -157,7 +160,6 @@ def main():
              .start())
     print(f"streaming {LANDING} -> PostgreSQL as run '{RUN_NAME}', trigger {TRIGGER}, "
           f"checkpoint {CHECKPOINTS}/{RUN_NAME}", flush=True)
-    stop_file = f"{CHECKPOINTS}/STOP_{RUN_NAME}"            # run.sh stop creates it
     while query.isActive:
         if os.path.exists(stop_file):
             print("stop requested: finishing the current batch, then stopping", flush=True)

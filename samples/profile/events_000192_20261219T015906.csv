@@ -1,0 +1,99 @@
+event_id,event_time,session_id,customer_id,product_id,category,event_type,quantity,unit_price,currency,device,city
+e-622dff809667b,2026-12-19 01:49:06,s-c6b46c9127,c-153559,9011,Appliances,View,1,5386.81,GHS,mobile_web,Tamale
+e-4d3ab2a0ded90,2026-12-19T01:59:05+00:00,s-96707a2d01,,9014,Appliances,view,1,2435.47,GHS,android,Kumasi
+e-02757c20a3099,2026-12-19 01:58:51,s-35ba121ac8,c-126634,9023,Groceries,View,1,283.55,GHS,android,Sunyani
+e-8bd16023995de,2026-12-19 01:58:58,s-58a7d21f60,,9008,Phones and Accessories,purchase,1,2702.68,GHS,android,Accra
+e-f69542d5499e0,19/12/2026 01:58,s-8716be84d2,,9017,Fashion,view,1,274.83,GHS,android,Accra
+e-6e433bc71a913,2026-12-19 01:58:42,s-c1b4991f27,c-102891,9014,Appliances,view,1,2435.47,GHS,android,Kumasi
+e-4667a81dbe5d6,2026-12-19 01:58:55,s-21f3e23a68,c-188761,9006,Phones and Accessories,PAGE_VIEW,1,1756.71,GHS,mobile_web,Tema
+e-37daf9266f720,2026-12-19 01:58:58,s-fd64a3ccd5,c-124407,9018,Fashion,view,1,466.18,GHS,desktop,Takoradi
+e-4288d218f1d8c,2026-12-19 01:58:52,s-de92ba4ef1,c-182710,9022,Groceries,view,1,42.09,GHS,ios,Tema
+e-c135f19981f27,2026-12-19 01:58:51,s-9b6e7a074b,,9026,Groceries,PAGE_VIEW,1,193.45,GHS,android,Lagos
+e-ead92bacb5823,2026-12-19 01:58:45,s-79a323af3a,c-181057,9015,Fashion,View,1,332.13,GHS,android,Accra
+e-b66f567c717d5,2026-12-19 01:59:04,s-3898aa4790,c-122406,9019,Fashion,View,1,299.11,GHS,android,Lagos
+e-5715523115491,2026-12-19 01:59:01,s-c7aa934163,,9006,Phones and Accessories,view,1,1756.71,GHS,desktop,Ho
+e-6312651903b0d,2026-12-19 01:59:06,s-6a960364c7,c-175887,9025,Groceries,view,1,300.94,GHS,android,Accra
+e-e6b6bb9c9aec7,2026-12-19 01:59:00,s-dda2d0ffc4,,9019,Fashion,view,1,299.11,GHS,android,Sunyani
+e-91d24e422de3d,2026-12-19 01:58:57,s-60f3a49178,,9008,Phones and Accessories,view,1,2702.68,GHS,desktop,Sunyani
+e-c4ba6da931f98,2026-12-19 01:59:05,s-bc051c2339,c-190257,9024,Groceries,View,1,254.35,GHS,mobile_web,Takoradi
+e-4a486dbe32a45,2026-12-19 01:58:48,s-02fcab66e9,c-132074,55882,Phones and Accessories,view,1,1756.71,GHS,android,Tema
+e-ac1fb9e99c4f9,2026-12-19 01:58:43,s-9c4c3527e2,,9016,Fashion,product_view,1,293.61,GHS,desktop,Accra
+e-7ca12c149c4f4,2026-12-19T01:58:44+00:00,s-703fa90033,,9014,Appliances,view,1,2435.47,GHS,android,Kumasi
+e-b480d3dd73192,2026-12-19 01:58:46,s-585d07c3ee,c-113823,9011,Appliances,view,1,5386.81,GHS,android,Tamale
+e-77af7f6116eb6,2026-12-19 01:58:59,s-700c917b47,c-125735,9011,Appliances,view,1,5386.81,GHS,android,Tamale
+e-c924b6e43e9b9,2026-12-19 01:58:44,s-b0ceaf6fa8,c-178757,9025,Groceries,add_to_cart,1,300.94,GHS,ios,Accra
+e-1f85f2f48f501,2026-12-19 01:59:03,s-0580836ee5,c-151544,9011,Appliances,view,1,5386.81,GHS,mobile_web,Kumasi
+e-e594129ab9592,2026-12-19 01:58:48,s-79a273e0fa,c-171397,9018,Fashion,PAGE_VIEW,1,466.18,GHS,android,Lagos
+e-9872a5aaf5665,2026-12-19 01:59:06,s-145122ff2a,c-134332,9011,Appliances,add_to_cart,1,5386.81,GHS,android,Takoradi
+e-ea7c4c5711b9a,2026-12-19 01:58:46,s-d9bb794509,c-177228,9016,Fashion,add_to_cart,1,293.61,GHS,android,Accra
+e-8b3019cadef4c,2026-12-19 01:58:53,s-221cca3071,,9025,Groceries,add_to_cart,1,300.94,GHS,mobile_web,Lagos
+e-e7148bdeff4c1,2026-12-19 01:58:54,s-44f38bc880,c-103271,9023,Groceries,product_view,1,283.55,GHS,android,Tamale
+e-c3b91e1cbbbe4,2026-12-19 01:58:52,s-9401c0e580,c-106847,9003,Phones and Accessories,view,1,680.72,GHS,android,Sunyani
+e-fa230c98c7a69,2026-12-19 01:58:55,s-5724b5a469,c-189124,9020,Fashion,View,1,171.18,GHS,desktop,Accra
+e-27db325f6f032,2026-12-19 01:58:41,s-9decbd1387,,9005,Phones and Accessories,product_view,1,2215.37,GHS,android,Tema
+e-f79b4008ffbea,2026-12-19 01:58:48,s-85304d7772,c-156367,9004,Phones and Accessories,view,1,1221.25,GHS
+e-6af2b9d2e7383,2026-12-19 01:58:49,s-512b1d488e,,9011,Appliances,view,1,5386.81,GHS,android,Accra
+e-ccefdb4e29981,2026-12-19 01:39:06,s-bb3aa64023,c-169165,9018,Fashion,view,1,466.18,GHS,android,Accra
+e-fe3ba1089c39c,2026-12-19 01:58:50,s-1259274d22,,9026,Groceries,view,1,19345,GHp,android,Takoradi
+e-a34f5bd449728,19/12/2026 01:58,s-db2f3bf50e,c-188934,9022,Groceries,add_to_cart,1,42.09,GHS,mobile_web,Ho
+e-dc9eac0ac269d,2026-12-19 01:58:48,s-f38c6dee3a,,9025,Groceries,AddToCart,1,300.94,GHS,android,Kumasi
+e-9a0117906acd2,2026-12-19 01:58:55,s-43d0f19057,c-176861,9017,Fashion,view,1,274.83,GHS,ios,Accra
+e-b741bd983cdd9,2026-12-19 01:58:44,s-d814c4707b,,9003,Phones and Accessories,add_to_cart,1,680.72,GHS,android,Accra
+e-803c643a4d06b,2026-12-19 01:59:04,s-85cf4601ab,c-136763,9016,Fashion,view,1,293.61,GHS,desktop,Lagos
+e-8ae5d7ba38995,2026-12-19T01:59:02+00:00,s-202c698541,c-114968,9017,Fashion,PAGE_VIEW,1,274.83,GHS,android,Tema
+e-31f7da5813e70,2026-12-19 01:59:01,s-7c94b241ed,c-156404,9010,Appliances,product_view,1,1987.63,GHS,ios,Kumasi
+e-b23349f78918c,2026-12-19 01:59:03,s-dbeaa758ad,,9025,Groceries,PAGE_VIEW,1,300.94,GHS,android,Accra
+e-8cd2c1751685d,2026-12-19 01:58:41,s-cd9c4b0f3d,c-100768,9022,Groceries,view,1,42.09,GHS,desktop,Cape Coast
+e-d7e8b523b5d43,1797645545423,s-754f2cfb1a,,9021,Groceries,product_view,1,115.93,GHS,android,Kumasi
+e-d727cd8c789dd,2026-12-19 01:58:50,s-3afc0ab4ae,c-108994,9008,Phones and Accessories,add_to_cart,1,2702.68,GHS,android,Tema
+e-eb76e72923478,1797645529423,s-dfbd2beef4,c-114028,9006,Phones and Accessories,view,1,1756.71,GHS,android,Lagos
+e-c4994836e221a,2026-12-19 01:40:06,s-905ad0d27d,c-197177,9021,Groceries,view,1,115.93,GHS,android,Ho
+e-7e6951519904a,2026-12-19T01:58:45+00:00,s-88d79d84da,,9021,Groceries,view,1,115.93,GHS,ios,Accra
+e-ba02e015459c8,2026-12-19 01:58:51,s-343b9bb488,c-184641,9002,Phones and Accessories,PAGE_VIEW,1,176.73,GHS,android,Sunyani
+e-cbd3c1e72bc2e,2026-12-19 01:58:44,s-fdc262037d,,9018,Fashion,PAGE_VIEW,1,466.18,GHS,ios,Lagos
+e-0d4f36aaf4425,2026-12-19 01:58:45,s-5aa530daf9,c-119683,9025,Groceries,PURCHASE,1,300.94,GHS,android,Tema
+e-f284ae66d8dc7,2026-12-19 01:58:52,s-52b273818e,,9018,Fashion,view,1,466.18,GHS,android,Accra
+e-351fad620f951,2026-12-19 01:58:50,s-a97bb6fe78,c-192843,9011,Appliances,AddToCart,1,5386.81,GHS,android,Cape Coast
+e-3a41b86170d67,2026-12-19 01:58:48,s-3e991c2d5f,,9011,Appliances,view,1,5386.81,GHS,android,Ho
+e-9f05d8572e139,2026-12-19T01:58:54+00:00,s-6a4bb42d29,,9008,Phones and Accessories,PAGE_VIEW,1,2702.68,GHS,android,Takoradi
+e-885cf7220d1d5,2026-12-19 01:58:41,s-ee0b16351b,,9025,Groceries,view,1,300.94,GHS,desktop,Tamale
+e-33a5e2032bad5,2026-12-19 01:59:05,s-037161bf1e,,9004,Phones and Accessories,view,1,1221.25,GHS,android,Accra
+e-2e2e52a1721ab,2026-12-19 01:58:41,s-bbb8d69924,,9004,Phones and Accessories,PAGE_VIEW,1,1221.25,GHS,desktop,Tamale
+e-9f31587adf65f,2026-12-19T01:58:50+00:00,s-6d33a6941f,,9024,Groceries,add_to_cart,2,254.35,GHS,android,Lagos
+e-618a7e6e9be1e,2026-12-19 01:58:57,s-e0351211e2,c-193810,9017,Fashion,product_view,1,274.83,GHS,android,Accra
+e-768b4efe5aff1,2026-12-19 01:58:48,s-53a666a5e1,,9024,Groceries,View,1,254.35,GHS,mobile_web,Tamale
+e-7813ee7c931c2,2026-12-19 01:58:49,s-6da955f3be,c-143687,9001,Phones and Accessories,add_to_cart,1,2458.68,GHS,ios,Accra
+e-3909b3985fefe,2026-12-19 01:58:58,s-ae1ba9f646,,9004,Phones and Accessories,AddToCart,1,1221.25,GHS,ios,Accra
+e-5ecff005954c6,2026-12-19 01:58:57,s-6859ee2334,c-136589,9003,Phones and Accessories,View,1,680.72,GHS,android,Accra
+e-1e7c6afe1bcd1,2026-12-19 01:59:03,s-ae41cf825d,c-169084,9012,Appliances,view,1,5647.11,GHS,desktop,Accra
+e-039b306ed69e7,2026-12-19 01:59:03,s-b223edae5c,c-149884,9011,Appliances,add_to_cart,5,5386.81,GHS,mobile_web,Accra
+e-d7b80a4f97592,2026-12-19 01:58:45,s-dd7218ba2f,c-187262,9002,Phones and Accessories,View,1,176.73,GHS,android,Lagos
+e-f255f2c175518,2026-12-19 01:58:44,s-3ef05f7feb,,9012,Appliances,View,1,5647.11,GHS,mobile_web,Ho
+e-a9ac1106b50c1,2026-12-19 01:58:48,s-5d998424cc,,9016,Fashion,purchase,1,293.61,GHS,android,Kumasi
+e-3380a7a4c2db4,2026-12-19 01:59:00,s-f6c24e46f4,,9009,Appliances,PAGE_VIEW,1,2245.47,GHS,android,Ho
+e-cb621dba8e883,2026-12-19T01:58:43+00:00,s-566cfd74fd,c-192943,9002,Phones and Accessories,PAGE_VIEW,1,176.73,GHS,desktop,Tema
+e-27c9cea799b5e,1797645528423,s-bb3aa64023,c-169165,9018,Fashion,View,1,466.18,GHS,android,Accra
+e-0a9a56c464c2f,2026-12-19 01:58:52,s-02fcab66e9,c-132074,9006,Phones and Accessories,View,1,1756.71,GHS,android,Tema
+e-303dc1949a597,2026-12-19T01:58:51+00:00,s-69db5142d9,,9008,Phones and Accessories,product_view,1,2702.68,GHS,android,Lagos
+e-a0890eaaffdee,2026-12-19 01:58:57,s-a81f5a6f58,c-164659,9015
+e-01c25f075bd2b,1797645528423,s-07a0d0721d,,9022,Groceries,purchase,1,42.09,GHS,mobile_web,Ho
+e-5310378baa613,2026-12-19 01:58:43,s-00b325ed6c,,9005,Phones and Accessories,PAGE_VIEW,1,2215.37,GHS,android,Sunyani
+e-111e61337d8c9,2026-12-19T01:58:47+00:00,s-b7fdb54c7d,c-146404,9006,Phones and Accessories,add_to_cart,1,1756.71,GHS,android,Tema
+e-aba8413a1c63f,2026-12-19 01:57:06,s-b5d1c1b5f4,c-111576,9021,Groceries,view,1,115.93,GHS,android,Sunyani
+e-d636eb3f13357,2026-12-19T01:59:06+00:00,s-4caf0377a8,c-139576,9012,Appliances,cart_add,1,5647.11,GHS,android,Tema
+e-1e041f72668de,2026-12-19 01:58:41,s-ab9fd8f99e,c-187979,9025,Groceries,View,1,300.94,GHS,android,Tamale
+e-df5fc758037a4,2026-12-19 01:58:51,s-1a44a0bdff,c-168207,9018,Fashion,product_view,1,466.18,GHS,android,Takoradi
+e-dacde6f19bf1c,2026-12-19 01:36:06,s-97556348b2,c-152211,9013,Appliances,View,1,6083.35,GHS,android,Sunyani
+e-3b4d90b26c7a1,1797645532423,s-a4e7028a98,c-120531,9023,Groceries,product_view,1,283.55,GHS,android,Kumasi
+e-854bbf16b2cf2,2026-12-19 01:58:44,s-ae44860ee7,,9002,Phones and Accessories,view,1,176.73,GHS,android,Kumasi
+e-cdb3507ede51a,2026-12-19T01:59:06+00:00,s-f06e16a35c,c-110466,9002,Phones and Accessories,View,1,176.73,GHS,ios,Sunyani
+e-1edb5b79a9a57,2026-12-19T01:58:58+00:00,s-a49e0a7594,c-189052,9002,Phones and Accessories,product_view,1,176.73,GHS,android,Accra
+e-e4ee47d0fa50b,2026-12-19 01:58:55,s-77dab19ef8,,9010,Appliances,view,1,1987.63,GHS,mobile_web,Tema
+e-6ec7e60974eed,2026-12-19 01:58:56,s-1ceefdbf5c,,9015,Fashion,product_view,1,332.13,GHS,desktop,Cape Coast
+e-a295a6ab0d49c,2026-12-19 01:58:52,s-e3710a8f50,,9023,Groceries,view,1,283.55,GHS,android,Ho
+e-49a83e3a110db,2026-12-19 01:58:58,s-832cbf5c73,c-171478,9018,Fashion,view,1,466.18,GHS,android,Kumasi
+e-2aa166522ba52,2026-12-19 01:58:51,s-8da1d6b2ea,c-180075,9025,Groceries,product_view,1,300.94,GHS,desktop,Cape Coast
+e-df99763a50807,2026-12-19 01:59:03,s-14296fb5d3,,9026,Groceries,PAGE_VIEW,1,193.45,GHS,android,Accra
+e-70fcadc38dae7,2026-12-19 01:58:48,s-39e41cafab,,9021,Groceries,view,1,115.93,GHS,android,Cape Coast
+e-614d3ccb65199,2026-12-19 01:58:48,s-35fb346b10,,9016,Fashion,View,1,293.61,GHS,ios,Accra
+e-8cfce9419db9a,2026-12-19 01:59:02,s-25d4008a05,c-188067,9004,Phones and Accessories,PAGE_VIEW,1,1221.25,GHS,android,Tamale

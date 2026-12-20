@@ -1,0 +1,8 @@
+BEGIN
+INSERT 0 2
+ category | cart_adds_15min | purchases_15min | conversion_15min_pct | conversion_today_pct |                signal                 
+----------+-----------------+-----------------+----------------------+----------------------+---------------------------------------
+ Fashion  |              60 |               3 |                  5.0 |                 26.9 | LOW: carts not turning into purchases
+(1 row)
+
+ROLLBACK
