@@ -1,0 +1,34 @@
+Measured on: Spark container 2 CPUs / 4 GB (driver 2 GB); landing in a Docker volume; generator in a separate container
+Step: asked 400 events/s for 3 min, 2026-12-20 UTC
+achieved 400 events/s against a target of 400, over 180.2s. Well short of the target means the generator itself is the bottleneck.
+--- landed -> committed per batch (oldest file in each batch), in seconds
+           scope           | batches | p50_s | p95_s | max_s 
+---------------------------+---------+-------+-------+-------
+ all batches               |      37 |   5.7 |   7.0 |  11.4
+ after start-up (batch 2+) |      35 |   5.7 |   6.1 |   6.7
+(2 rows)
+
+--- feed rate actually delivered
+ event_rows | feed_seconds | feed_events_per_s 
+------------+--------------+-------------------
+      72088 |          180 |             400.6
+(1 row)
+
+--- every line accounted for (lines = headers + loaded + duplicates + conflicts + quarantined)
+ lines | accounted | loaded | duplicates | conflicts | quarantined 
+-------+-----------+--------+------------+-----------+-------------
+ 72965 |     72965 |  70083 |        485 |       223 |        1297
+(1 row)
+
+--- loaded rows in raw_events vs loaded in batches
+ raw_events | loaded 
+------------+--------
+      70083 |  70083
+(1 row)
+
+--- scoreboard vs recomputed from raw events (must be 0)
+ differing_rows 
+----------------
+              0
+(1 row)
+
