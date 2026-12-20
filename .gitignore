@@ -19,3 +19,4 @@ Thumbs.db
 *.log
 tmp/samples/
 jobs/logs/
+samples/

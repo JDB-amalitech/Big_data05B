@@ -34,7 +34,9 @@ the inbox. Their first step and every recovery step are written down for someone
 Today the feed delivers about 26 shopper actions per second; a flash sale doubles that. [after load
 test: the highest rate tested that stayed under 30 seconds, and where it broke.] Kloud Kart's expected
 tripling, with a flash sale on top, is about 156 per second; on this ordinary machine that kept
-activity fresh within [after load test] seconds. We tested the live system at up to 192 times today's traffic. It stayed within 30 seconds up to
+activity fresh within activity fresh within about 6 seconds (95% of updates on a normal day arrived within 5.8 seconds).
+
+We tested the live system ... seconds. We tested the live system at up to 192 times today's traffic. It stayed within 30 seconds up to
 38 times today's traffic, including three times today's level, where most updates arrived within about
 6 seconds. It starts falling behind somewhere between 38 and 96 times today's traffic; even then no
 purchase was lost or counted twice, the figures simply arrived later. So it is **bigger than Kloud Kart

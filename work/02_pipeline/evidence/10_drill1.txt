@@ -1,0 +1,63 @@
+=== KILL
+Sun, Dec 20, 2026  7:37:13 AM
+kill exit: 0
+=== DETECT
+Sun, Dec 20, 2026  7:38:37 AM
+job: NOT RUNNING
+--- last log lines
+2026-12-20 07:37:00 UTC batch 39: lines 165 = headers 2 + loaded 157 + duplicates 3 + conflicts 2 + quarantined 1 (0.3 s)
+2026-12-20 07:37:05 UTC batch 40: lines 84 = headers 1 + loaded 81 + duplicates 0 + conflicts 0 + quarantined 2 (0.2 s)
+2026-12-20 07:37:10 UTC batch 41: lines 126 = headers 2 + loaded 121 + duplicates 1 + conflicts 0 + quarantined 2 (0.9 s)
+--- files in landing: 100
+--- last 5 batches (seconds from file landing to committed)
+ batch_id | files | lines_read | oldest_file_s | newest_file_s |         committed_at          
+----------+-------+------------+---------------+---------------+-------------------------------
+       41 |     2 |        126 |           5.7 |           2.7 | 2026-12-20 07:37:11.249158+00
+       40 |     1 |         84 |           2.8 |           2.8 | 2026-12-20 07:37:05.325202+00
+       39 |     2 |        165 |           4.1 |           1.0 | 2026-12-20 07:37:00.544557+00
+       38 |     2 |        233 |           5.0 |           2.0 | 2026-12-20 07:36:55.52092+00
+       37 |     1 |         99 |           3.0 |           3.0 | 2026-12-20 07:36:50.465772+00
+(5 rows)
+
+--- seconds since the last commit
+ idle_s 
+--------
+   90.2
+(1 row)
+
+=== RECOVER
+Sun, Dec 20, 2026  7:39:09 AM
+started run 'events_v1'; log: jobs/logs/events_v1.log
+=== CHECK
+Sun, Dec 20, 2026  7:40:48 AM
+--- every line accounted for (lines = headers + loaded + duplicates + conflicts + quarantined)
+ lines | accounted | loaded | duplicates | conflicts | quarantined 
+-------+-----------+--------+------------+-----------+-------------
+  7992 |      7992 |   7684 |         57 |        22 |         133
+(1 row)
+
+--- loaded rows in raw_events vs loaded in batches
+ raw_events | loaded 
+------------+--------
+       7684 |   7684
+(1 row)
+
+--- scoreboard vs recomputed from raw events (must be 0)
+ differing_rows 
+----------------
+              0
+(1 row)
+
+--- landed -> committed per batch (oldest file in each batch), in seconds
+           scope           | batches | p50_s | p95_s | max_s 
+---------------------------+---------+-------+-------+-------
+ all batches               |      43 |   4.3 |   6.3 | 149.9
+ after start-up (batch 2+) |      41 |   4.2 |   5.5 | 149.9
+(2 rows)
+
+--- feed rate actually delivered
+ event_rows | feed_seconds | feed_events_per_s 
+------------+--------------+-------------------
+       7896 |          297 |              26.5
+(1 row)
+
