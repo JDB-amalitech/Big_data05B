@@ -24,9 +24,23 @@
 ## Demonstration (2026-12-20, Spark container 2 CPUs / 4 GB)
 Feed of 6 min at the normal rate; the job was stopped on purpose with `./run.sh stop`, then restarted
 about 3 min later with `./run.sh start`. Evidence: `work/02_pipeline/evidence/07_freshness_alert_log.txt`,
-`08_alert_emails.txt`, `08_alert_inbox.png`.
+`work/02_pipeline/evidence/08_alert_emails.txt`, `work/02_pipeline/evidence/08_alert_inbox.png`.
 
 | Time (UTC) | Event |
 |---|---|
 | 07:17:48–07:21:15 | healthy: oldest waiting file 0–12 s old |
-| about 07:21:03 | job stopped (last file loaded; derived: 33 s waiting at
+| about 07:21:03 | job stopped (derived: the oldest waiting file was 33 s old at 07:21:36) |
+| 07:21:36 | first check over 30 s (33 s); no alert yet |
+| **07:21:58** | second check over 30 s (54 s) → **[FIRING] email** |
+| 07:22:20–07:24:03 | still firing; up to 180 s and 60 files waiting; no repeat email (under 15 min) |
+| 07:24:24 | job restarted and the backlog of 60 files was loaded: 0 s waiting |
+| **07:24:43** | second check under 30 s → **[CLEARED] email** (07:24:42) |
+
+Result: data went stale at about 07:21:03, the alert fired 55 s later, and it cleared 19 s after recovery,
+with exactly 2 emails.
+
+## Limits (not verified)
+- The watcher runs on the same machine as the pipeline; if that machine stops, the watcher stops too and
+  no email is sent. A check from a second machine would cover this.
+- If the storefront stops sending files, nothing is waiting, so the alert stays quiet. That is an upstream outage,
+  not a pipeline delay, and needs its own check on "minutes since the last file".
